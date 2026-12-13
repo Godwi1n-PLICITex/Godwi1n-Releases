@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Godwi1n eSports — Official Android App</title>
+  <meta name="description" content="Download the official Godwi1n eSports BGMI Android app for scrims, tournaments, live room IDPs, and leaderboards." />
+  <meta name="theme-color" content="#101317" />
+  <style>
+    :root {
+      --accent: #B5BDC0;
+      --glow: #61696F;
+      --base: #101317;
+      --card: #1D2226;
+      --border: #EFF0EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 50% -10%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 55%), var(--base);
+      color: #f4f6fb;
+      min-height: 100vh;
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+    }
+    .wrap { max-width: 540px; margin: 0 auto; }
+    .hero {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      background: color-mix(in srgb, var(--card) 88%, #000);
+      border: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .55);
+    }
+    .banner {
+      width: 100%; height: 150px; object-fit: cover; display: block;
+      filter: brightness(.75);
+      background: linear-gradient(135deg, var(--accent), #111522);
+    }
+    .hero-body { padding: 0 22px 26px; text-align: center; }
+    .logo {
+      width: 84px; height: 84px; border-radius: 20px; object-fit: cover;
+      margin: -42px auto 14px; display: block;
+      border: 2px solid color-mix(in srgb, var(--border) 85%, #fff);
+      background: var(--base);
+      box-shadow: 0 10px 30px rgba(0,0,0,.6);
+    }
+    h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; }
+    .sub { color: #a7b0c4; font-size: .94rem; margin-top: 6px; }
+    .meta-row {
+      display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;
+      margin: 16px 0 20px;
+    }
+    .pill {
+      font-size: .78rem; font-weight: 600; color: #dbe2f3;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 5px 11px; border-radius: 999px;
+    }
+    .btn-primary {
+      display: block; width: 100%; text-decoration: none;
+      background: linear-gradient(135deg, var(--accent), var(--glow));
+      color: #fff; font-weight: 800; font-size: 1.04rem;
+      padding: 15px 20px; border-radius: 14px;
+      box-shadow: 0 10px 30px color-mix(in srgb, var(--accent) 40%, transparent);
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .btn-primary:active { transform: scale(.98); }
+    .btn-primary:hover { filter: brightness(1.07); }
+    .hint { font-size: .8rem; color: #8c96ad; margin-top: 10px; }
+    .card {
+      margin-top: 16px; padding: 20px; border-radius: 18px;
+      background: color-mix(in srgb, var(--card) 82%, #000);
+      border: 1px solid rgba(255,255,255,.1);
+    }
+    .card h2 { font-size: 1rem; margin-bottom: 12px; font-weight: 700; }
+    .steps { list-style: none; display: grid; gap: 10px; }
+    .steps li {
+      display: flex; gap: 12px; align-items: flex-start;
+      font-size: .9rem; color: #cfd6e6;
+    }
+    .num {
+      flex: 0 0 24px; height: 24px; border-radius: 50%;
+      background: rgba(255,255,255,.1); color: #fff;
+      display: grid; place-items: center; font-size: .78rem; font-weight: 700;
+      margin-top: 1px;
+    }
+    details {
+      margin-top: 16px; padding: 16px 20px; border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.08);
+      font-size: .88rem; color: #aeb7cb;
+    }
+    summary { cursor: pointer; font-weight: 700; color: #dbe2f3; }
+    .staff-btn {
+      display: inline-block; margin-top: 12px; text-decoration: none;
+      padding: 10px 16px; border-radius: 10px; font-weight: 700;
+      background: rgba(255,255,255,.09); color: #fff;
+      border: 1px solid rgba(255,255,255,.16);
+    }
+    .notes { white-space: pre-wrap; font-size: .84rem; color: #aeb7cb; margin-top: 8px; }
+    .footer {
+      text-align: center; margin-top: 24px; font-size: .78rem; color: #717b91;
+    }
+    .footer a { color: #9ea8bf; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <img class="banner" src="./org_banner.webp" alt="Godwi1n eSports Banner" onerror="this.style.display='none'" />
+      <div class="hero-body">
+        <img class="logo" src="./org_logo.webp" alt="Godwi1n eSports Logo" onerror="this.style.display='none'" />
+        <h1>Godwi1n eSports</h1>
+        <p class="sub">Official BGMI Scrims, Tournaments, Live IDPs &amp; Standings</p>
+        <div class="meta-row">
+          <span class="pill" id="ver">Latest Release</span>
+          <span class="pill" id="size">Android APK</span>
+          <span class="pill">Auto-Updates Enabled</span>
+        </div>
+        <a class="btn-primary" id="pub-dl" href="https://github.com/Godwi1n-PLICITex/Godwi1n-Releases/releases/latest/download/godwi1n-public.apk">
+          Download Godwi1n App (Android)
+        </a>
+        <p class="hint">Official signed release · Direct download from GitHub Releases</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How to Install on Android (30 Seconds)</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><span>Tap <strong>Download Godwi1n App</strong> above and open <code>godwi1n-public.apk</code> once downloaded.</span></li>
+        <li><span class="num">2</span><span>If Android prompts <em>"Install unknown apps"</em>, tap <strong>Settings → Allow from this source</strong>, then tap <strong>Install</strong>.</span></li>
+        <li><span class="num">3</span><span>Open the app, sign in with your <strong>Google account</strong>, and start joining scrims. Future updates install directly inside the app.</span></li>
+      </ol>
+    </section>
+
+    <details id="notes-box" style="display:none">
+      <summary>What's new in <span id="notes-ver">this release</span></summary>
+      <div class="notes" id="notes-body"></div>
+    </details>
+
+    <details>
+      <summary>Organiser / Caster? Download Staff App</summary>
+      <p style="margin-top:8px">For authorised Godwi1n Organisers and Casters only. Regular players should install the main app above.</p>
+      <a class="staff-btn" id="staff-dl" href="https://github.com/Godwi1n-PLICITex/Godwi1n-Releases/releases/latest/download/godwi1n-staff.apk">
+        Download Staff APK
+      </a>
+    </details>
+
+    <footer class="footer">
+      Godwi1n eSports · <a href="https://github.com/Godwi1n-PLICITex/Godwi1n-Releases/releases/latest">View checksums &amp; GitHub Release</a>
+    </footer>
+  </main>
+
+  <script>
+    fetch("https://api.github.com/repos/Godwi1n-PLICITex/Godwi1n-Releases/releases/latest")
+      .then(r => r.ok ? r.json() : null)
+      .then(rel => {
+        if (!rel) return;
+        if (rel.tag_name) {
+          document.getElementById("ver").textContent = rel.tag_name;
+          document.getElementById("notes-ver").textContent = rel.tag_name;
+        }
+        const pub = (rel.assets || []).find(a => a.name === "godwi1n-public.apk");
+        const stf = (rel.assets || []).find(a => a.name === "godwi1n-staff.apk");
+        if (pub) {
+          document.getElementById("pub-dl").href = pub.browser_download_url;
+          document.getElementById("size").textContent = (pub.size / (1024 * 1024)).toFixed(1) + " MB · APK";
+        }
+        if (stf) document.getElementById("staff-dl").href = stf.browser_download_url;
+        if (rel.body && rel.body.trim()) {
+          document.getElementById("notes-body").textContent = rel.body.trim();
+          document.getElementById("notes-box").style.display = "block";
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
